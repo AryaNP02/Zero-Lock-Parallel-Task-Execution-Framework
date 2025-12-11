@@ -2,7 +2,7 @@
 
 ## Implementation Overview
 
-This project is a complete Python implementation of the **IBMPS (Identity-Based Multiproxy Signature)** cryptographic protocol, providing a distributed drone swarm communication framework where multiple drones collaboratively sign emergency messages using cryptographic delegation and signature aggregation—secured by bilinear pairings and identity-based cryptography.
+This project is a complete Python implementation of the **IBMPS (Identity-Based Multiproxy Signature)** cryptographic protocol, providing a distributed drone swarm communication framework where multiple drones collaboratively sign emergency messages using cryptographic delegation and signature aggregation—secured by bilinear pairings and Identity-Based Cryptography.
 
 ---
 
